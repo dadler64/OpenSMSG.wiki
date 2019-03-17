@@ -6,7 +6,7 @@ Most of the work right now is focused on decompiling files to understand how the
 ### General
 
 - [[Running the Original Game]]
-- [[FAQ & Issues]]
+- [[FAQ]]
 - [[Original Patch Notes]]
 - [[Known Issues from SMSG Readme]]
 - [[Discovered Bugs]]
