@@ -13,9 +13,9 @@ Most of the work right now is focused on decompiling files to understand how the
 
 ### Contributing
 
-- [[Program structure]]
+- [[Original Game Structure]]
 - [[Planned Features]]
-- [[Feature requests]]
+- [[Feature Requests]]
 
 ### SMSG Technical Information
 
