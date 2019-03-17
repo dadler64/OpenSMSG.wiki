@@ -5,7 +5,6 @@ Most of the work right now is focused on decompiling files to understand how the
 ## Pages
 ### General
 - [[FAQ]]
-- [[Original Patch Notes]]
 - [[Known Issues from SMSG Readme]]
 - [[Discovered Bugs]]
 
@@ -16,15 +15,18 @@ Most of the work right now is focused on decompiling files to understand how the
 
 ### Contributing
 
-- [[OpenSMSG Program Structure]]
-- [[Planned Features]]
-- [[Feature Requests]]
+- [Planned Features]()
+- [Feature Requests]
 
 ### SMSG Technical Information
 
 - [[Advanced Navigation]]
 - [[Course Building Strategies]]
 - [[Resort Operation Notes]]
+
+### SMSG Game Tips & Notes
+
+- [[Original Patch Notes]]
 
 ## External Resources 
 
