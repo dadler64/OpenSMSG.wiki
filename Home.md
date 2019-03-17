@@ -4,16 +4,19 @@ Most of the work right now is focused on decompiling files to understand how the
 
 ## Pages
 ### General
-
-- [[Running the Original Game]]
 - [[FAQ]]
 - [[Original Patch Notes]]
 - [[Known Issues from SMSG Readme]]
 - [[Discovered Bugs]]
 
+### Debugging
+- [[Running the Original Game]]
+- [[SMSG Program Structure]]
+- [[]]
+
 ### Contributing
 
-- [[Original Game Structure]]
+- [[OpenSMSG Program Structure]]
 - [[Planned Features]]
 - [[Feature Requests]]
 
