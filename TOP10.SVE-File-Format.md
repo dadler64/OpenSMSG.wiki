@@ -1,9 +1,8 @@
-# top10.sve
 
-## File Structure
 
 This is a special type of [[SVE File Format]] which contains the game's record of the top 10 players. This file should be 1560 bytes long which is comprised of 10 "chunks" that are 156 byte in size. Each chunk contains a record for a top 10 course in order from 1 to 10. Below is a table which represents the contents of one of these chunks.
 
+## File Structure
 | Offset | Size | Content | About |
 |------- | ---- | ------- | ----- |
 | 0x0    | 16 bits | **Name of Pro Golfer** | Name size based off max name size found in [[PRO File format]] |
