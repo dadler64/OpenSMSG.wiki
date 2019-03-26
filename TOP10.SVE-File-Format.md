@@ -5,7 +5,7 @@ This is a special type of [[SVE File Format]] which contains the game's record o
 ## File Structure
 | Offset | Size | Content | About |
 |------- | ---- | ------- | ----- |
-| 0x0    | 16 bits | **Name of Pro Golfer** | Name size based off max name size found in [[PRO File format]] |
+| 0x0    | 16 bits | **Player Name** | Name of the Pro Golfer of the course that the palyer controls. The size is based off the max name size found in [[PRO File format]] (15 bits with a 0 bit at the end) |
 | 0x40   | 32 bits | **Name of Golf Course** | This is being estimated as a 32 bit string. The course name only appears on the top course in the Top 10 Screen |
 | 0x80   | 16 bits | **Course Fun Rating** | A simple 16 bit signed integer. Unknown if `0xffff is the limit` | 
 | 0x84   | 16 bits | **Course Skill Rating** | A simple 16 bit signed integer which need to be divided by 10^x in order to get a skill rating decimal that has 2 places and is less than 10. There doesn't seem to be any rounding going on for the decimals. Unknown if `0xffff is the limit` |
