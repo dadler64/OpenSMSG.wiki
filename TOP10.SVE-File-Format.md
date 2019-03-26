@@ -11,7 +11,7 @@ This is a special type of [[SVE File Format]] which contains the game's record o
 | 0x80   | 16 bits | **Course Fun Rating** | A simple 16 bit signed integer. Unknown if `0xffff is the limit` | 
 | 0x84   | 16 bits | **Course Skill Rating** | A simple 16 bit signed integer which need to be divided by 10^x in order to get a skill rating decimal that has 2 places and is less than 10. There doesn't seem to be any rounding going on for the decimals. Unknown if `0xffff is the limit` |
 | 0x88   | 16 bits | **Course Monetary Balance** | A simple 16 bit signed integer. Unknown if `0xffff is the limit` |
-| 0x98   | **Unknown** 4 byte segment containing `ff ff ff ff` |
+| 0x98   | 32 bits | **Unknown** | A constant 4 byte (32 bit) segment containing `ff ff ff ff` found in the last 4 bytes of each chunk. Could be a possible checksum or way for the game to know it is the end of a chunk? |
 
 ## Course Total Score
 You might have noticed that the total score data is missing above. The course score for any of those 10 courses doesn't seem to be stored in this file. My best guess is that the overall score is calculated using a formula in the game and the three represented ratings in the file. This page will be updated as more research into this is done.
